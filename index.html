@@ -11,24 +11,64 @@
     <header class="relative">
       <div>
         <div class="relative  ">
-          <div class="border-2 ">
-            <img class="h-[35rem] " src="images/penn-dental-cedar-2.jpeg" alt="">
-            <div class="absolute top-0 -bottom-0 right-0 left-0 bg-blue-600 bg-opacity-30"></div>
+          <div class="">
+            <img class="h-[36rem] w-full object-cover " src="images/penn-dental-cedar-2.jpeg" alt="">
+            <div class="absolute top-0 -bottom-0 right-0 left-0 bg-black bg-opacity-30"></div>
           </div>
           <div class="absolute top-0 right-12 left-12 border-b-[1px]">
-            <div class="flex justify-between  text-white">
+            <div class="flex justify-between  text-white lg:hidden">
               <p><i class="fa-solid fa-magnifying-glass fa-2xl"></i></p>
               <p class="w-44"><img src="images/UPenn-logo.svg" alt=""></p>
               <p><i class="fa-solid fa-bars fa-2xl"></i></p>
             </div>
+            <div class="hidden lg:flex justify-between">
+              <div><p class="w-44"><img src="images/UPenn-logo.svg" alt=""></p></div>
+              <div class="flex gap-8 self-center">
+                <div  class="text-white self-center"><p><i class="fa-solid fa-magnifying-glass fa-2xl"></i></p></div>
+                <div class="text-white self-center"><p>RESOURCES <i class="fa-solid fa-angle-down fa-xl"></i></p></div>
+                <div class="w-44 h-12 bg-red-700 text-white text-xl flex justify-center"><button>GIVE TO PENN</button></div>
+
+              </div>
+            </div>
           </div>
+          <nav class="absolute top-16 right-0 hidden lg:flex">
+            <div class="group">
+              <ul class="text-white text-md font-bold flex gap-4">
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60">ACADEMICS <i class="fa-solid fa-angle-down fa-xl"></i>
+                  <div class="hidden">
+                    <ul class ="justify-center pt-4 absolute left-0 bg-white right-4 sm:right-24 lg:right-20 sm:left-32 md:left-64 lg:left-[44rem] top-18 rounded-lg">
+                      <li>Undergraduate</li>
+                      <li>Graduate</li>
+                      <li>School</li>
+                      <li>Glabal initiatives</li>
+                      <li>Interdisciplinary</li>
+                      <li>Online Learning</li>
+                      <li>Off-Compus Learning </li>
+                      <li>Library</li>
+                    </ul>
+
+                  </div>
+                </li>
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60 ">ADMISSIONS & AID</li>
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60">ATHLETICS</li>
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60">RESEARCH & INNOVATION <i class="fa-solid fa-angle-down fa-xl"></i></li>
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60"> LIFE AT PENN <i class="fa-solid fa-angle-down fa-xl"></i></li>
+                <li class="hover:underline underline-offset-8 decoration-yellow-600 decoration-2 after:content-['/'] after:opacity-60"> ABOUT <i class="fa-solid fa-angle-down fa-xl"></i></li>
+              </ul>
+
+            </div>
+            
+          </nav>
         </div>
-        <div class="absolute right-12 left-12 top-20 text-white opacity-90 flex flex-col gap-12">
+        <div class="absolute right-12 lg:right-[38rem] left-12  lg:bottom-0 lg:pt-14 top-20 text-white opacity-90 flex flex-col gap-12 justify-center transition duration-1000 lg:gap-2 ease-in-out group">
           <h1 class="text-xl font-bold">Health & Medicine</h1>
           <p class="text-3xl font-serif">Penn Dental on Cedar Bridges medicine and dentisty, lightens ER demands</p>
-          <p class="text-lg font-bold">Penn Dental Medicine at PHMC on Cedar is one of five comminity care Programs the School of Dental Medicine
+          <p class="text-2xl opacity-60"><i class="fa-solid fa-minus fa-2xl"></i></p>
+          <p class="text-lg font-bold lg:hidden group-hover:block">
+            Penn Dental Medicine at PHMC on Cedar is one of five comminity care Programs the School of Dental Medicine
             operates. At Penn Dentall on Cedar, part of the mission is to integrate dental and medical care.
           </p>
+        
         </div>
       </div>
     </header>
